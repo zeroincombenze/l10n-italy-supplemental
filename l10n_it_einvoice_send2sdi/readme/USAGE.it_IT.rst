@@ -1,1 +1,1 @@
-Clicccare su bottone [Invia a Sdi]
+Clicccare su bottone [`Invia a Sdi`]

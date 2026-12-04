@@ -110,14 +110,14 @@ correct product to be used in bill line, setting the related tax and account.
 Usage | Utilizzo
 ----------------
 
-* ☰ Accounting > Purchases > Electronic Bill > [Create]
-* Upload XML file and click on [Save]
+* ☰ Accounting > Purchases > Electronic Bill > [`Create`]
+* Upload XML file and click on [`Save`]
 
 
 If you use the module *l10n_it_einvoice_send2sdi* you will see records from SdI.
 
-* View bill content clicking on [Show preview]
-* Click in [Action] and run 'Import e-bill' wizard to create a draft bill or run 'Link to existing bill' to link the XML file to an already (automatically) created bill
+* View bill content clicking on [`Show preview`]
+* Click in [`Action`] and run 'Import e-bill' wizard to create a draft bill or run 'Link to existing bill' to link the XML file to an already (automatically) created bill
 
 In the incoming electronic bill files list you will see, by default, files to be registered.
 These are files not yet linked to one or more bills.
@@ -219,7 +219,7 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
-10.0.1.3.62 (2026-09-26)
+10.0.1.3.62 (2026-12-04)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * [QUA] Test coverage 73% (1567: 422+1145) [0 TestPoints] - quality rating 43 (target 100)
@@ -279,7 +279,7 @@ Authors | Autori
 * `Agile Business Group sagl <https://www.agilebg.com>`__
 * Innoviu srl <False>
 * `Pointec s.r.l. <https://www.pointec.it>`__
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 * `Odoo Community Association (OCA) <https://odoo-community.org>`__
 * `Innoviu Srl <http://www.innoviu.com>`__
 
@@ -327,7 +327,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-09-26
+Last Update / Ultimo aggiornamento: 2026-12-04
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Alfa-black.png
     :target: https://odoo-community.org/page/development-status

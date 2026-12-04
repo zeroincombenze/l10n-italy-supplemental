@@ -1,8 +1,9 @@
-10.0.1.0.64 (2026-09-08)
+10.0.1.0.64 (2026-11-30)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * [IMP] Minor improvements
-* [QUA] Test coverage 15% (833: 707+126) [1 TestPoints] - quality rating 12 (target 100)
+* [FIX] Italian translation of button "Verifica invio" (was "Inio verifica")
+* [QUA] Test coverage 39% (810: 491+319) [0 TestPoints] - quality rating 26 (target 100)
 
 10.0.1.0.60 (2026-04-12)
 ~~~~~~~~~~~~~~~~~~~~~~~~

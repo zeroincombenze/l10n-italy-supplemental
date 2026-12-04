@@ -284,7 +284,7 @@ msgstr "Metodo di consegna non supportato"
 #. module: l10n_it_einvoice_send2sdi
 #: model:ir.ui.view,arch_db:l10n_it_einvoice_send2sdi.view_fatturapa_evolve_attachment_form
 msgid "Verifica invio"
-msgstr "Inio verifica"
+msgstr "Verifica invio"
 
 #. module: l10n_it_einvoice_send2sdi
 #: code:addons/l10n_it_einvoice_send2sdi/models/attachment.py:755

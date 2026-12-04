@@ -1,4 +1,4 @@
-Quando un ordine è annnulato, appare il bottone [Nuova copia preventivo] che
+Quando un ordine è annnulato, appare il bottone [`Nuova copia preventivo`] che
 cree una nuova revisione del preventivo con lo stesso numero di base e il suffisso
 di revisione.
 

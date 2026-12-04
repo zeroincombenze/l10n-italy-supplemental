@@ -54,7 +54,7 @@ Warning: Custom4 > 0 and < 60 disable downloaded flag
 Usage | Utilizzo
 ----------------
 
-Click on button [Invia a Sdi]
+Click on button [`Invia a Sdi`]
 
 
 
@@ -153,11 +153,12 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
-10.0.1.0.64 (2026-09-08)
+10.0.1.0.64 (2026-11-30)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * [IMP] Minor improvements
-* [QUA] Test coverage 15% (833: 707+126) [1 TestPoints] - quality rating 12 (target 100)
+* [FIX] Italian translation of button "Verifica invio" (was "Inio verifica")
+* [QUA] Test coverage 39% (810: 491+319) [0 TestPoints] - quality rating 26 (target 100)
 
 10.0.1.0.60 (2026-04-12)
 ~~~~~~~~~~~~~~~~~~~~~~~~
@@ -229,7 +230,7 @@ Odoo is a trademark of `Odoo S.A. <https://www.odoo.com/>`__ (formerly OpenERP)
 Authors | Autori
 ----------------
 
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 * `Pointec s.r.l. <https://www.pointec.it>`__
 
 
@@ -266,7 +267,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-09-08
+Last Update / Ultimo aggiornamento: 2026-11-30
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status

@@ -1,6 +1,6 @@
 Per gestire i dati di configurazione, l'utente deve avere:
 
-☰ Impostazioni > Utenti > Utenti > *UTENTE* > [Modifica] > Applicazione > Contabilità > Consigliere
+☰ Impostazioni > Utenti > Utenti > *UTENTE* > [`Modifica`] > Applicazione > Contabilità > Consigliere
 
 I dati di configurazione sono:
 
@@ -10,4 +10,4 @@ I dati di configurazione sono:
 
 ☰ Contabilità > Configurazione > Contabilità > Configurazione CONAI > Categorie CONAI cliente
 
-☰ Contabilità > Vendite > Prodotti > *PRODOTTO* > [Modifica] > Categoria CONAI
+☰ Contabilità > Vendite > Prodotti > *PRODOTTO* > [`Modifica`] > Categoria CONAI
