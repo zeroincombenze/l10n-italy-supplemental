@@ -153,12 +153,12 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
-10.0.1.0.64 (2026-11-30)
+10.0.1.0.64 (2026-12-13)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * [IMP] Minor improvements
 * [FIX] Italian translation of button "Verifica invio" (was "Inio verifica")
-* [QUA] Test coverage 39% (810: 491+319) [0 TestPoints] - quality rating 26 (target 100)
+* [QUA] Test coverage 51% (833: 409+424) [54 TestPoints] - quality rating 37 (target 100)
 
 10.0.1.0.60 (2026-04-12)
 ~~~~~~~~~~~~~~~~~~~~~~~~
@@ -205,12 +205,6 @@ ChangeLog History | Cronologia modifiche
 
 
 10.0.1.0.51 (2025-01-13)
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-* [FIX] New Evolve PA states / Nuovi stati fattura PA
-* [QUA] Test coverage 15% (821: 694+127) [1 TestPoints] - quality rating 10 (target 100)
-
-10.0.1.0.50 (2024-12-12)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * [FIX] New Evolve PA states / Nuovi stati fattura PA
@@ -267,7 +261,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-11-30
+Last Update / Ultimo aggiornamento: 2026-12-13
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status

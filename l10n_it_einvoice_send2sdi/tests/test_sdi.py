@@ -24,6 +24,13 @@ _logger = logging.getLogger(__name__)
 MODULE_LOGGER = "odoo.addons.l10n_it_einvoice_send2sdi.models.attachment"
 
 
+class _DropErrors(logging.Filter):
+    """Python 2.7 requires a Filter object (a function has no .filter)."""
+
+    def filter(self, record):
+        return record.levelno < logging.ERROR
+
+
 @contextmanager
 def expected_errors():
     """Drop the ERROR records the module logs on purpose when the simulator fails.
@@ -31,7 +38,7 @@ def expected_errors():
     The test runner marks the whole run as failed when the log holds an ERROR line.
     """
     logger = logging.getLogger(MODULE_LOGGER)
-    flt = lambda record: record.levelno < logging.ERROR  # noqa: E731
+    flt = _DropErrors()
     logger.addFilter(flt)
     try:
         yield
