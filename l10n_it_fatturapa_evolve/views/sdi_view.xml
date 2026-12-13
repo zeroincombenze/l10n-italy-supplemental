@@ -6,6 +6,12 @@
         <field name="model">sdi.channel</field>
         <field name="inherit_id" ref="l10n_it_sdi_channel.view_sdi_channel_form" />
         <field name="arch" type="xml">
+                <xpath expr="//header" position="inside">
+                    <button name="button_receive_via_evolve" type="object"
+                        string="Receive e-bills"
+                        attrs="{'invisible': [('channel_type', '!=', 'evolve')]}"
+                    />
+                </xpath>
                 <xpath expr="//newline" position="after">
                     <group attrs="{'invisible': [('channel_type', '!=', 'evolve')]}">
                         <field name="client_id"
@@ -29,6 +35,19 @@
                         <field name="capture_days"/>
                     </group>
                 </xpath>
+        </field>
+    </record>
+
+    <record id="view_fatturapa_in_attachment_form" model="ir.ui.view">
+        <field name="name">fatturapa.attachment.in.evolve.form</field>
+        <field name="model">fatturapa.attachment.in</field>
+        <field name="inherit_id"
+            ref="l10n_it_fatturapa_in.view_fatturapa_in_attachment_form" />
+        <field name="arch" type="xml">
+            <field name="e_invoice_received_date" position="after">
+                <field name="evolve_uid"
+                    attrs="{'invisible': [('evolve_uid', '=', False)]}" />
+            </field>
         </field>
     </record>
 </odoo>

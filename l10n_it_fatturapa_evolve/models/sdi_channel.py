@@ -15,6 +15,7 @@ from python_plus import _b
 
 from odoo import api, fields, models, _
 from odoo.exceptions import UserError
+from odoo.addons.l10n_it_sdi_channel.models.sdi import fatturapa_regex
 
 _logger = logging.getLogger(__name__)
 
@@ -198,12 +199,13 @@ class SdIChannel(models.Model):
 
     @api.model
     def evolve_request(
-            self, action, archive, domain=None, invoices=None, attachment=None):
+            self, action, archive, domain=None, invoices=None, attachment=None,
+            request=None):
         """Send a request to Evolve"""
         data = {}
         errmsg = ""
         header = self.evolve_header()
-        request = {}
+        request = dict(request or {})
         if domain:
             self.evolve_add_domain(request, domain)
         if invoices:
@@ -421,3 +423,126 @@ class SdIChannel(models.Model):
                     att_state = self.evolve_document_response(documents[last_ix])
             if att.state != att_state:
                 att.state = att_state
+
+    def evolve_is_configured(self):
+        self.ensure_one()
+        return bool(
+            self.client_id
+            and self.client_key
+            and self.client_company_id
+            and self.sender_url
+        )
+
+    @api.model
+    def evolve_received_date(self, value):
+        """Convert Evolve timestamp (Italian local time) to UTC naive datetime"""
+        try:
+            local_dt = datetime.strptime(
+                (value or "")[:19].replace("T", " "), "%Y-%m-%d %H:%M:%S"
+            )
+        except ValueError:
+            return fields.Datetime.now()
+        return (
+            pytz.timezone("Europe/Rome")
+            .localize(local_dt)
+            .astimezone(pytz.utc)
+            .replace(tzinfo=None)
+        )
+
+    def evolve_search_received(self):
+        """Return the e-bills received by Evolve in the last capture_days days"""
+        limit_date = (
+            datetime.now() - timedelta(days=self.capture_days or 60)
+        ).strftime("%Y-%m-%dT%H:%M:%S")
+        data, sts, errmsg = self.evolve_request(
+            "Cerca", self.archive_in, domain=["DataRicezione", ">", limit_date]
+        )
+        if sts:
+            return []
+        return self.evolve_document_list(data.get("Documenti") or [])
+
+    def evolve_download_bill(self, uid):
+        """Download from Evolve the e-bill file of document uid
+
+        Returns the tuple (document, file name, file content)"""
+        data, sts, errmsg = self.evolve_request(
+            "Recupera",
+            self.archive_in,
+            request={
+                "Documento": {"CampiDinamici": [{"Nome": "Uid", "Valore": uid}]},
+                "Recupera": 2,
+            },
+        )
+        if sts or not data.get("Documenti"):
+            return {}, False, False
+        doc = self.evolve_parse_documento(data["Documenti"][0])
+        files = [x for x in data.get("Files") or [] if x.get("Nome")]
+        chosen = [x for x in files if x["Nome"] == doc.get("NomeFile")] or [
+            x for x in files if fatturapa_regex.match(x["Nome"])
+        ]
+        if not chosen or not chosen[0].get("Bytes"):
+            _logger.warning("Evolve.Recupera -> no e-bill file in document %s" % uid)
+            return doc, False, False
+        return doc, chosen[0]["Nome"], b64decode(chosen[0]["Bytes"])
+
+    def evolve_receive_bill(self, doc):
+        """Create the e-bill attachment from a document found in Evolve"""
+        attachment_model = self.env["fatturapa.attachment.in"]
+        uid = doc["Uid"]
+        full_doc, file_name, file_content = self.evolve_download_bill(uid)
+        if not file_name:
+            return attachment_model
+        # Signed and unsigned files are the same e-bill
+        names = [file_name]
+        if file_name.lower().endswith(".p7m"):
+            names.append(file_name[:-4])
+        else:
+            names.append(file_name + ".p7m")
+        existing = attachment_model.sudo().search([("name", "in", names)])
+        if existing:
+            # Already received (i.e. uploaded by hand): do not download it again
+            existing.filtered(lambda x: not x.evolve_uid).write({"evolve_uid": uid})
+            return attachment_model
+        return self.receive_fe(
+            {file_name: file_content},
+            dict(),
+            company_id=self.company_id.id,
+            e_invoice_received_date=self.evolve_received_date(
+                doc.get("DataRicezione") or full_doc.get("DataRicezione")
+            ),
+            evolve_uid=uid,
+        )
+
+    @api.multi
+    def receive_via_evolve(self):
+        """Receive the supplier e-bills from Evolve"""
+        attachment_model = self.env["fatturapa.attachment.in"]
+        received = attachment_model
+        for channel in self:
+            if channel.channel_type != "evolve":
+                continue
+            if not channel.evolve_is_configured():
+                _logger.warning("SDI channel %s not configured" % channel.name)
+                continue
+            for doc in channel.evolve_search_received():
+                uid = doc.get("Uid")
+                if not uid or attachment_model.sudo().search(
+                    [("evolve_uid", "=", uid)], limit=1
+                ):
+                    continue
+                try:
+                    with self.env.cr.savepoint():
+                        received |= channel.evolve_receive_bill(doc)
+                except Exception:
+                    # One wrong e-bill must not stop the other ones
+                    self.invalidate_cache()
+                    _logger.exception("Evolve: e-bill %s not received" % uid)
+        return received
+
+    @api.multi
+    def button_receive_via_evolve(self):
+        for channel in self:
+            if not channel.evolve_is_configured():
+                raise UserError(_("SDI channel %s not configured") % channel.name)
+        self.receive_via_evolve()
+        return True

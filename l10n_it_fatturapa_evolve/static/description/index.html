@@ -1,21 +1,11 @@
 
 <section class="oe_container">
     <div class="oe_row oe_spaced">
-        <div class="oe_span6">
-            <p align="center">
-                <img src="l10n_uk.png" alt="English" style="width:28px;height:16px;"/>
-                <img src="l10n_us.png" alt="English" style="width:28px;height:16px;"/>
-            </p>
-            <h2 class="oe_slogan" style="color:#162832;">Invio fatture elettroniche tramite Evolve</h2>
-        </div>
-        <div class="oe_span6">
-            <p align="center">
-                <img src="l10n_it.png" alt="Italiano" style="width:28px;height:16px;"/>
-            </p>
-            <h2 class="oe_slogan" style="color:#162832;">Documentazione non disponibile</h2>
+        <div class="oe_span12">
+            <h2 class="oe_slogan" style="color:#162832;">Invio e ricezione fatture elettroniche tramite Evolve</h2>
         </div>
         <div class="oe_demo oe_screenshot">
-            
+            Unknown description_img
         </div>
     </div>
 </section>
@@ -27,13 +17,143 @@
                 <img src="l10n_uk.png" alt="English" style="width:28px;height:16px;"/>
                 <img src="l10n_us.png" alt="English" style="width:28px;height:16px;"/>
             </p>
-            <p class="oe_mt16" align="justify">No info available</p>
+            <p class="oe_mt16" align="justify">This module exchanges e-invoices with SdI through the Evolve portal (web service).
+<p align="justify">
+<ul>
+<li>Customer e-invoices are sent to the portal and their SdI state is checked every hour</li>
+<li>Supplier e-bills received by the portal are downloaded every hour</li>
+</ul>
+</p></p>
         </div>
         <div class="oe_span6">
             <p align="center">
                 <img src="l10n_it.png" alt="Italiano" style="width:28px;height:16px;"/>
             </p>
-            <p class="oe_mt16" align="justify">Descrizione non disponibile</p>
+            <p class="oe_mt16" align="justify">Questo modulo scambia le fatture elettroniche con lo SdI tramite il portale Evolve
+(web service).
+<p align="justify">
+<ul>
+<li>Le fatture elettroniche clienti sono inviate al portale e il loro stato SdI &#232;
+  verificato ogni ora</li>
+<li>Le fatture elettroniche fornitori ricevute dal portale sono scaricate ogni ora</li>
+</ul>
+</p></p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="oe_row oe_spaced">
+        <h3 align="center" style="color:#162832;font-size: 26px;font-weight: 300;">Configuration | Configurazione</h3>
+        <div class="oe_span6">
+            <p align="center">
+                <img src="l10n_uk.png" alt="English" style="width:28px;height:16px;"/>
+                <img src="l10n_us.png" alt="English" style="width:28px;height:16px;"/>
+            </p>
+            <p class="oe_mt16" align="justify"><span class="fa fa-th-large" style="color:#7C7BAD"/> Invoicing &#187; Configuration &#187; Accounting &#187; ES Channels
+<p align="justify">
+Values:
+</p><p align="justify">
+<ul>
+<li>ES channel type = Evolve (Web service)</li>
+<li>Client ID = <i>Supplied by Evolve</i></li>
+<li>Client Key = <i>Supplied by Evolve</i></li>
+<li>Company ID of client = <i>Supplied by Evolve</i></li>
+<li>Sender URL = https://www.certdoc.it/rest/api/v1/</li>
+<li>Archive # to send = <i>Evolve sent archive</i> (default 3)</li>
+<li>Archive # sent = <i>Evolve out archive</i> (default 1)</li>
+<li>Archive # to receive = <i>Evolve in archive</i> (default 2)</li>
+<li># days for search = supplier e-bills received by Evolve in these last days are
+  downloaded (default 60)</li>
+</ul>
+</p><p align="justify">
+The channel must be set as ES channel of the company:
+</p><p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Invoicing &#187; Configuration &#187; Settings &#187; Electronic Invoices &#187; ES channel
+</p><p align="justify">
+Supplier e-bills are created by the user set in "E-bill creator" of the same page.
+</p><p align="justify">
+The scheduled action "Receive supplier e-invoices" downloads the supplier e-bills
+every hour:
+</p><p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Settings &#187; Technical &#187; Automation &#187; Scheduled Actions
+</p></p>
+        </div>
+        <div class="oe_span6">
+            <p align="center">
+                <img src="l10n_it.png" alt="Italiano" style="width:28px;height:16px;"/>
+            </p>
+            <p class="oe_mt16" align="justify"><span class="fa fa-th-large" style="color:#7C7BAD"/> Fatturazione &#187; Configurazione &#187; Contabilit&#224; &#187; Canali SdI
+<p align="justify">
+Valori:
+</p><p align="justify">
+<ul>
+<li>Tipo canale SdI = Evolve (Web service)</li>
+<li>Client ID = <i>Fornito da Evolve</i></li>
+<li>Client Key = <i>Fornito da Evolve</i></li>
+<li>Company ID of client = <i>Fornito da Evolve</i></li>
+<li>Sender URL = https://www.certdoc.it/rest/api/v1/</li>
+<li>Archive # to send = <i>Archivio Evolve da inviare</i> (predefinito 3)</li>
+<li>Archive # sent = <i>Archivio Evolve inviate</i> (predefinito 1)</li>
+<li>Archive # to receive = <i>Archivio Evolve ricevute</i> (predefinito 2)</li>
+<li># days for search = sono scaricate le fatture fornitori ricevute da Evolve in
+  questi ultimi giorni (predefinito 60)</li>
+</ul>
+</p><p align="justify">
+Il canale deve essere impostato come canale SdI dell'azienda:
+</p><p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Fatturazione &#187; Configurazione &#187; Impostazioni &#187; Fatture elettroniche &#187; Canale SdI
+</p><p align="justify">
+Le fatture elettroniche fornitori sono create dall'utente impostato in "Creatore
+e-fattura" nella stessa pagina.
+</p><p align="justify">
+L'azione pianificata "Receive supplier e-invoices" scarica le fatture elettroniche
+fornitori ogni ora:
+</p><p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Impostazioni &#187; Funzioni tecniche &#187; Automazione &#187; Azioni pianificate
+</p></p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="oe_row oe_spaced">
+        <h3 align="center" style="color:#162832;font-size: 26px;font-weight: 300;">Usage | Utilizzo</h3>
+        <div class="oe_span6">
+            <p align="center">
+                <img src="l10n_uk.png" alt="English" style="width:28px;height:16px;"/>
+                <img src="l10n_us.png" alt="English" style="width:28px;height:16px;"/>
+            </p>
+            <p class="oe_mt16" align="justify">Supplier e-bills are downloaded from Evolve every hour and are listed in:
+<p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Invoicing &#187; Purchases &#187; Electronic Bill &#187; Incoming E-bill Files
+</p><p align="justify">
+To download them at once:
+</p><p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Invoicing &#187; Configuration &#187; Accounting &#187; ES Channels &#187; <i>CHANNEL</i> &#187; [`Receive e-bills`]
+</p><p align="justify">
+Every e-bill is downloaded just once: the field "Evolve UID" of the e-bill file
+holds the identifier of the document in the portal. An e-bill file with the same
+name (signed or not) is never downloaded again.
+</p></p>
+        </div>
+        <div class="oe_span6">
+            <p align="center">
+                <img src="l10n_it.png" alt="Italiano" style="width:28px;height:16px;"/>
+            </p>
+            <p class="oe_mt16" align="justify">Le fatture elettroniche fornitori sono scaricate da Evolve ogni ora e sono elencate
+in:
+<p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Fatturazione &#187; Acquisti &#187; Fattura elettronica &#187; File e-fatture in ingresso
+</p><p align="justify">
+Per scaricarle subito:
+</p><p align="justify">
+<span class="fa fa-th-large" style="color:#7C7BAD"/> Fatturazione &#187; Configurazione &#187; Contabilit&#224; &#187; Canali SdI &#187; <i>CANALE</i> &#187; [`Ricevi e-fatture`]
+</p><p align="justify">
+Ogni fattura elettronica &#232; scaricata una sola volta: il campo "UID Evolve" del file
+e-fattura contiene l'identificativo del documento nel portale. Un file e-fattura con
+lo stesso nome (firmato o no) non &#232; mai scaricato di nuovo.
+</p></p>
         </div>
     </div>
 </section>
@@ -42,8 +162,15 @@
     <div class="oe_row oe_spaced">
         <h3 align="center" style="color:#162832;font-size: 26px;font-weight: 300;">ChangeLog History | Cronologia modifiche</h3>
         <div class="oe_span12">
-<h4>12.0.1.0.2 (2026-11-04)</h4>
+<h4>12.0.1.0.3 (2026-12-13)</h4>
 <p align="justify">
+<ul>
+<li>[QUA] Test coverage 49% (311: 159+152) [0 TestPoints] - quality rating 31 (target 100)</li>
+<li>[NEW] Receive supplier e-bills from Evolve portal (scheduled and by button)</li>
+</ul>
+</p><p align="justify">
+<h4>12.0.1.0.2 (2026-11-04)</h4>
+</p><p align="justify">
 <ul>
 <li>[FIX] Sent e-invoice marked as sender error, so it had to be checked and sent again</li>
 <li>[FIX] Multiple e-invoices: sending stopped after the first success instead of on error</li>
@@ -85,6 +212,6 @@
     </div>
     <div class="oe_row oe_spaced">
         <p>This module is part of <a href="https://github.com/zeroincombenze/l10n-italy-supplemental">l10n-italy-supplemental</a> project.</p>
-        <p>Published information on | Informazioni pubblicate: 2026-11-11</p>
+        <p>Published information on | Informazioni pubblicate: 2026-12-13</p>
     </div>
 </section>

@@ -1,9 +1,9 @@
 #  License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 {
     "name": "ITA - Fattura elettronica - Supporto Evolve",
-    "version": "12.0.1.0.2",
+    "version": "12.0.1.0.3",
     "category": "Localization/Italy",
-    "summary": "Invio fatture elettroniche tramite Evolve",
+    "summary": "Invio e ricezione fatture elettroniche tramite Evolve",
     "author": "SHS-AV s.r.l.",
     "website": "https://www.zeroincombenze.it/fatturazione-elettronica",
     "development_status": "Alpha",

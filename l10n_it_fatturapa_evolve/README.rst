@@ -1,8 +1,8 @@
 =============================================================
-|icon| ITA - Fattura elettronica - Supporto Evolve 12.0.1.0.2
+|icon| ITA - Fattura elettronica - Supporto Evolve 12.0.1.0.3
 =============================================================
 
-**Invio fatture elettroniche tramite Evolve**
+**Invio e ricezione fatture elettroniche tramite Evolve**
 
 .. |icon| image:: https://raw.githubusercontent.com/zeroincombenze/l10n-italy-supplemental/12.0/l10n_it_fatturapa_evolve/static/description/icon.png
 
@@ -14,14 +14,71 @@
 Overview | Panoramica
 =====================
 
-|en| No info available
+|en| This module exchanges e-invoices with SdI through the Evolve portal (web service).
 
-|it| Descrizione non disponibile
+* Customer e-invoices are sent to the portal and their SdI state is checked every hour
+* Supplier e-bills received by the portal are downloaded every hour
+
+
+|it| Questo modulo scambia le fatture elettroniche con lo SdI tramite il portale Evolve
+(web service).
+
+* Le fatture elettroniche clienti sono inviate al portale e il loro stato SdI è
+  verificato ogni ora
+* Le fatture elettroniche fornitori ricevute dal portale sono scaricate ogni ora
 
 
 |thumbnail|
 
 .. |thumbnail| image:: https://raw.githubusercontent.com/zeroincombenze/l10n-italy-supplemental/12.0/l10n_it_fatturapa_evolve/static/description/
+
+
+Configuration | Configurazione
+------------------------------
+
+☰ Invoicing > Configuration > Accounting > ES Channels
+
+Values:
+
+* ES channel type = Evolve (Web service)
+* Client ID = *Supplied by Evolve*
+* Client Key = *Supplied by Evolve*
+* Company ID of client = *Supplied by Evolve*
+* Sender URL = https://www.certdoc.it/rest/api/v1/
+* Archive # to send = *Evolve sent archive* (default 3)
+* Archive # sent = *Evolve out archive* (default 1)
+* Archive # to receive = *Evolve in archive* (default 2)
+* # days for search = supplier e-bills received by Evolve in these last days are
+  downloaded (default 60)
+
+The channel must be set as ES channel of the company:
+
+☰ Invoicing > Configuration > Settings > Electronic Invoices > ES channel
+
+Supplier e-bills are created by the user set in "E-bill creator" of the same page.
+
+The scheduled action "Receive supplier e-invoices" downloads the supplier e-bills
+every hour:
+
+☰ Settings > Technical > Automation > Scheduled Actions
+
+
+
+Usage | Utilizzo
+----------------
+
+Supplier e-bills are downloaded from Evolve every hour and are listed in:
+
+☰ Invoicing > Purchases > Electronic Bill > Incoming E-bill Files
+
+To download them at once:
+
+☰ Invoicing > Configuration > Accounting > ES Channels > *CHANNEL* > [`Receive e-bills`]
+
+Every e-bill is downloaded just once: the field "Evolve UID" of the e-bill file
+holds the identifier of the document in the portal. An e-bill file with the same
+name (signed or not) is never downloaded again.
+
 
 
 Getting started | Primi passi
@@ -119,6 +176,12 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
+12.0.1.0.3 (2026-12-13)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [QUA] Test coverage 49% (311: 159+152) [0 TestPoints] - quality rating 31 (target 100)
+* [NEW] Receive supplier e-bills from Evolve portal (scheduled and by button)
+
 12.0.1.0.2 (2026-11-04)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -181,7 +244,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-11-11
+Last Update / Ultimo aggiornamento: 2026-12-13
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Alfa-black.png
     :target: https://odoo-community.org/page/development-status

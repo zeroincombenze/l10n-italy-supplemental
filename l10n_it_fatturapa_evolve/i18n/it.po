@@ -40,3 +40,31 @@ msgstr "PEC"
 #: selection:sdi.channel,channel_type:0
 msgid "SDICoop (Web service)"
 msgstr "SDICoop (Web Service)"
+
+#. module: l10n_it_fatturapa_evolve
+#: model:ir.model.fields,field_description:l10n_it_fatturapa_evolve.field_fatturapa_attachment_in__evolve_uid
+msgid "Evolve UID"
+msgstr "UID Evolve"
+
+#. module: l10n_it_fatturapa_evolve
+#: model:ir.model.fields,help:l10n_it_fatturapa_evolve.field_fatturapa_attachment_in__evolve_uid
+msgid "Identifier of the e-bill in the Evolve portal"
+msgstr "Identificativo della fattura elettronica nel portale Evolve"
+
+#. module: l10n_it_fatturapa_evolve
+#: model_terms:ir.ui.view,arch_db:l10n_it_fatturapa_evolve.view_sdi_channel_form
+msgid "Receive e-bills"
+msgstr "Ricevi e-fatture"
+
+#. module: l10n_it_fatturapa_evolve
+#: model:ir.actions.server,name:l10n_it_fatturapa_evolve.receive_einvoice_ir_actions_server
+#: model:ir.cron,cron_name:l10n_it_fatturapa_evolve.receive_einvoice
+#: model:ir.cron,name:l10n_it_fatturapa_evolve.receive_einvoice
+msgid "Receive supplier e-invoices"
+msgstr "Ricezione fatture elettroniche fornitori"
+
+#. module: l10n_it_fatturapa_evolve
+#: code:addons/l10n_it_fatturapa_evolve/models/sdi_channel.py:0
+#, python-format
+msgid "SDI channel %s not configured"
+msgstr "Canale SdI %s non configurato"

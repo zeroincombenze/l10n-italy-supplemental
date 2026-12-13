@@ -2,3 +2,4 @@
 
 from . import sdi_channel
 from . import res_company
+from . import fatturapa_attachment_in
