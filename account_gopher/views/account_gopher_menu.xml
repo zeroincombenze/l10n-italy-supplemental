@@ -2,7 +2,6 @@
 <odoo>
 
     <record id="action_account_wizard" model="ir.actions.act_window">
-        <field name="key2">client_action_multi</field>
         <field name="name">Account Configuration Assistant</field>
         <field name="res_model">gopher.configure.wizard</field>
         <field name="view_mode">form</field>
