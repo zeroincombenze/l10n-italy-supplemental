@@ -21,7 +21,7 @@
 
 {
     'name': 'zeroincombenze - Controlli su codici PdC',
-    'version': '0.1',
+    'version': '7.0.0.1.1',
     'depends': ['base', 'account'],
     'author': 'SHS-AV s.r.l.',
     'maintainer': 'Valerio Grosso',
@@ -30,7 +30,7 @@ Zeroincombenze(R)
 =================
 [EN] chart of account code validate
 -----------------------------------
-Zeroincombenze®, with module l10n_it_fiscal,
+Zeroincombenze®, with module l10n_it_coa,
 suppplies Italian standard chart of account
 which covers full Italian fiscal laws.
 
@@ -44,7 +44,7 @@ to Zeroincombenze® schema.
 
 [IT] validazione codici piano dei conti
 ---------------------------------------
-Zeroincombenze®, tramite il modulo l10n_it_fiscal,
+Zeroincombenze®, tramite il modulo l10n_it_coa,
 fornisce un piano dei conti che copre tutte le esigenze fiscali italiane.
 
 Tuttavia, ogni società deve essere in grado di apportare modifiche
