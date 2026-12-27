@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <record id="l10n_it_account_tax_kind.n1" model="account.tax.kind">
+        <field name="name">Escluse ex art. 15 DPR 633/72 (dal 2027 art. 29 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_account_tax_kind.n2_1" model="account.tax.kind">
+        <field name="name">non soggette ad IVA ai sensi degli artt. da 7 a 7-septies del DPR 633/72 (dal 2027 art. 2 c.1, art. 15, artt. 17-20, art. 22 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_account_tax_kind.n7" model="account.tax.kind">
+        <field name="name">IVA assolta in altro stato UE e regimi OSS/IOSS (dal 2027 art. 23 e artt. 149-151 D.Lgs. 10/2026)</field>
+    </record>
+
+</odoo>

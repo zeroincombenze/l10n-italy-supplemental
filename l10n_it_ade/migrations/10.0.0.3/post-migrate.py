@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2016-22 - SHS-AV s.r.l. <https://www.zeroincombenze.it/>
+# Copyright 2016-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # Contributions to development, thanks to:
 # * Antonio Maria Vigliotti <antoniomaria.vigliotti@gmail.com>
@@ -172,7 +172,7 @@ def migrate(cr, version):
         env = api.Environment(cr, SUPERUSER_ID, {})
         assosoftware_model = env["italy.ade.tax.assosoftware"]
         tax_model = env["account.tax"]
-        nature_model = env["italy.ade.tax.nature"]
+        nature_model = env["account.tax.kind"]
         env["res.company"]
         cur_company_id = False
         cur_company_pay = False

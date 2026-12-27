@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2016-25 - SHS-AV s.r.l. <https://www.zeroincombenze.it/>
+# Copyright 2016-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 #
 {
     "name": "base_rule_multireport",
-    "version": "10.0.0.2.35",
+    "version": "10.0.0.2.36",
     "category": "Generic Modules/Accounting",
     "summary": "Manage document multiple reports",
     "author": "SHS-AV s.r.l.",
@@ -25,6 +25,7 @@
         "l10n_it_ricevute_bancarie",
         "l10n_it_einvoice_base",
     ],
+    "version_depends": ["l10n_it_ade>=10.0.0.3.11"],
     "external_dependencies": {
         "python": [
             "PyPDF2",
@@ -74,5 +75,6 @@
     ],
     "maintainer": "Antonio M. Vigliotti <antoniomaria.vigliotti@gmail.com>",
     "installable": True,
+    "pre_init_hook": "check_4_depending",
     "post_init_hook": "update_template_ref_post",
 }

@@ -1,6 +1,6 @@
-========================================================
-|icon| Account Assistant/Assistente contabile 10.0.0.2.9
-========================================================
+=========================================================
+|icon| Account Assistant/Assistente contabile 10.0.0.2.10
+=========================================================
 
 **Configure account records**
 
@@ -128,31 +128,18 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
+10.0.0.2.10 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Tax nature is OCA model account.tax.kind / Natura IVA nel modello OCA account.tax.kind
+* [IMP] 2027 tax codes are not changed / I codici IVA 2027 non sono modificati
+* [IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade
+
 10.0.0.2.9 (2024-03-25)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * [IMP] Documentation upgrade
 * [IMP] New menu reconcile move / Nuovo menù riconciliazione contabile
-
-10.0.0.2.8 (2022-07-22)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-* [IMP] New tax checks / Nuovi controlli IVA
-
-10.0.0.2.7 (2022-06-27)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-* [IMP] RC new checks / Nuovi controlli RC
-
-10.0.0.2.6 (2022-06-24)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-* [IMP] RC configuraton / Configurazione reverse charge
-
-10.0.0.2.5 (2022-06-20)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-* [IMP] Tax nature rename
 
 
 
@@ -168,7 +155,7 @@ Odoo is a trademark of `Odoo S.A. <https://www.odoo.com/>`__ (formerly OpenERP)
 Authors | Autori
 ----------------
 
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 
 
 
@@ -203,7 +190,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2024-03-25
+Last Update / Ultimo aggiornamento: 2026-12-27
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2020-24 - SHS-AV s.r.l. <https://www.zeroincombenze.it/>
+# Copyright 2020-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # Contributions to development, thanks to:
 # * Antonio Maria Vigliotti <antoniomaria.vigliotti@gmail.com>
@@ -12,10 +12,8 @@ import re
 from odoo import _, models
 from python_plus import _u
 
-# Zeroincombenze use "italy.ade.tax.nature", OCA "account.tax.kind"
-# NATURE_MODEL = 'account.tax.kind'
-# NATURE_ID = 'kind_id'
-NATURE_MODEL = "italy.ade.tax.nature"
+# Same model of OCA
+NATURE_MODEL = "account.tax.kind"
 NATURE_ID = "kind_id"
 
 # Nature(text), law number(number), law supplemental(text), \
@@ -226,6 +224,10 @@ class AccountTax(models.Model):
         res = {}
         parsed = []
         for tax in tax_model.search([]):
+            if getattr(tax, "valid_2027", False):
+                # D.Lgs. 10/2026: articles have other numbers and the configuration
+                # is copied from the 2026 code by module l10n_it_tax2027
+                continue
             parsed.append(tax)
             if tax.company_id.id != cur_company_id:
                 cur_company_pay = "I"
@@ -583,7 +585,7 @@ class AccountTax(models.Model):
                     ("description", "=", tmpl.description),
                     ("company_id", "=", company.id),
                 ]
-            )
+            ).filtered(lambda x: not getattr(x, "valid_2027", False))
             actioned = ""
             if len(tax) == 1:
                 vals = get_tmpl_values(tmpl, rec=tax)

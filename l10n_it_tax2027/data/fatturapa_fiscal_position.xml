@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <record id="l10n_it_einvoice_base.fatturapa_RF04" model="fatturapa.fiscal_position">
+        <field name="name">Agricoltura e attività connesse e pesca (artt. 34 e 34-bis, D.P.R. 633/1972; dal 2027 artt. 133 e 135 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF05" model="fatturapa.fiscal_position">
+        <field name="name">Vendita sali e tabacchi (art. 74, c.1, D.P.R. 633/1972; dal 2027 art. 139, c.1, lett. a) D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF07" model="fatturapa.fiscal_position">
+        <field name="name">Editoria (art. 74, c.1, D.P.R. 633/1972; dal 2027 art. 139, c.1, lett. b) D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF08" model="fatturapa.fiscal_position">
+        <field name="name">Gestione di servizi di telefonia pubblica (art. 74, c.1, D.P.R. 633/1972; dal 2027 art. 139, c.1, lett. c) D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF09" model="fatturapa.fiscal_position">
+        <field name="name">Rivendita di documenti di trasporto pubblico e di sosta (art. 74, c.1, D.P.R. 633/1972; dal 2027 art. 139, c.1, lett. d) D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF10" model="fatturapa.fiscal_position">
+        <field name="name">Intrattenimenti, giochi e altre attività di cui alla tariffa allegata al D.P.R. 640/72 (art. 74, c.6, D.P.R. 633/1972; dal 2027 art. 139, c.6 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF11" model="fatturapa.fiscal_position">
+        <field name="name">Agenzie di viaggi e turismo (art. 74-ter, D.P.R. 633/1972; dal 2027 art. 141 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF13" model="fatturapa.fiscal_position">
+        <field name="name">Vendite a domicilio (art. 25-bis, c.6, D.P.R. 600/1973; dal 2027 art. 39, c.6 D.Lgs. 33/2025)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF14" model="fatturapa.fiscal_position">
+        <field name="name">Rivendita di beni usati, di oggetti d’arte, d’antiquariato o da collezione (art. 36, D.L. 41/1995; dal 2027 artt. 143 e 147 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF15" model="fatturapa.fiscal_position">
+        <field name="name">Agenzie di vendite all’asta di oggetti d’arte, antiquariato o da collezione (art. 40-bis, D.L. 41/1995; dal 2027 art. 148 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF16" model="fatturapa.fiscal_position">
+        <field name="name">IVA per cassa P.A. (art. 6, c.5, D.P.R. 633/1972; dal 2027 art. 24, c.5 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF17" model="fatturapa.fiscal_position">
+        <field name="name">IVA per cassa (art. 32-bis, D.L. 83/2012; dal 2027 art. 132 D.Lgs. 10/2026)</field>
+    </record>
+    <record id="l10n_it_einvoice_base.fatturapa_RF19" model="fatturapa.fiscal_position">
+        <field name="name">Regime forfettario (art. 1, c.54-89, L. 190/2014; dal 2027 artt. 232-243 D.Lgs. 117/2026)</field>
+    </record>
+    <record id="fatturapa_RF20" model="fatturapa.fiscal_position">
+        <field name="code">RF20</field>
+        <field name="name">Regime transfrontaliero di franchigia IVA (Direttiva UE 2020/285)</field>
+    </record>
+    <record id="fatturapa_RF21" model="fatturapa.fiscal_position">
+        <field name="code">RF21</field>
+        <field name="name">Regime forfetario di cui all’art. 86 D.Lgs. 117/2017 (ODV e APS)</field>
+    </record>
+
+</odoo>

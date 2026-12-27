@@ -8,7 +8,7 @@
 #
 # This free software is released under GNU Affero GPL3
 # author: Antonio M. Vigliotti - antoniomaria.vigliotti@gmail.com
-# (C) 2017-2020 by SHS-AV s.r.l. - http://www.shs-av.com - info@shs-av.com
+# (C) 2017-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 import os
 import re
@@ -16,7 +16,7 @@ import sys
 import argparse
 
 
-__version__ = "10.0.0.3.6"
+__version__ = "10.0.0.3.11"
 
 
 def wash_source(lines, kind):
@@ -289,7 +289,7 @@ def main(cli_args=None):
     cli_args = cli_args or sys.argv[1:]
     parser = argparse.ArgumentParser(
         description="Generate file to generate XML files",
-        epilog="© 2017-2022 by SHS-AV s.r.l."
+        epilog="© 2017-26 Zeroincombenze srls"
     )
     parser.add_argument('-3', '--python3', action='store_true')
     parser.add_argument('-S', '--dec2str', action='store_false', default=True)

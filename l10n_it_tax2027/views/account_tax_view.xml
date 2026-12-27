@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <record id="view_tax_form_tax2027" model="ir.ui.view">
+        <field name="name">account.tax.form.tax2027</field>
+        <field name="model">account.tax</field>
+        <field name="inherit_id" ref="account.view_tax_form" />
+        <field name="arch" type="xml">
+            <notebook position="inside">
+                <page string="2027" name="tax2027">
+                    <group>
+                        <field name="valid_2027" />
+                        <field
+                            name="tax_2027_id"
+                            domain="[('id', '!=', id), ('type_tax_use', '=', type_tax_use), ('company_id', '=', company_id), ('tax_2027_id', '=', False)]"
+                            options="{'no_create': True}"
+                            attrs="{'invisible': [('valid_2027', '=', True)]}"
+                        />
+                        <field
+                            name="tax_2026_id"
+                            domain="[('id', '!=', id), ('type_tax_use', '=', type_tax_use), ('company_id', '=', company_id), ('valid_2027', '=', False)]"
+                            options="{'no_create': True}"
+                            attrs="{'invisible': [('valid_2027', '=', False)]}"
+                        />
+                    </group>
+                </page>
+            </notebook>
+        </field>
+    </record>
+
+    <record id="view_tax_tree_tax2027" model="ir.ui.view">
+        <field name="name">account.tax.tree.tax2027</field>
+        <field name="model">account.tax</field>
+        <field name="inherit_id" ref="account.view_tax_tree" />
+        <field name="arch" type="xml">
+            <field name="description" position="after">
+                <field name="valid_2027" />
+            </field>
+        </field>
+    </record>
+
+    <record id="view_tax_search_tax2027" model="ir.ui.view">
+        <field name="name">account.tax.search.tax2027</field>
+        <field name="model">account.tax</field>
+        <field name="inherit_id" ref="account.view_account_tax_search" />
+        <field name="arch" type="xml">
+            <filter name="purchase" position="after">
+                <separator />
+                <filter
+                    name="valid_2027"
+                    string="2027 codes"
+                    domain="[('valid_2027', '=', True)]"
+                />
+                <filter
+                    name="replaced_2027"
+                    string="2026 codes replaced"
+                    domain="[('tax_2027_id', '!=', False)]"
+                />
+            </filter>
+        </field>
+    </record>
+
+</odoo>

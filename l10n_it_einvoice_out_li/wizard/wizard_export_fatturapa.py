@@ -70,6 +70,10 @@ class WizardExportFatturapa(models.TransientModel):
                 ImponibileImporto="0.00",
                 Imposta="0.00",
                 Natura="N1",
-                RiferimentoNormativo="Esclusa ex. Art. 15",
+                RiferimentoNormativo=(
+                    "Esclusa ex art. 29 D.Lgs. 10/2026"
+                    if (invoice.date_invoice or "") >= "2027-01-01"
+                    else "Esclusa ex. Art. 15"
+                ),
             )
             body.DatiBeniServizi.DatiRiepilogo.append(riepilogo)

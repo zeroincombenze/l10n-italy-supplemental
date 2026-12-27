@@ -1,5 +1,5 @@
 =============================================================
-|icon| EInvoice + FatturaPA/l10n_it_einvoice_base 10.0.2.1.28
+|icon| EInvoice + FatturaPA/l10n_it_einvoice_base 10.0.2.1.29
 =============================================================
 
 **Infrastructure for Italian Electronic Invoice + FatturaPA**
@@ -305,35 +305,18 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
+10.0.2.1.29 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Tax nature is OCA model account.tax.kind / Natura IVA nel modello OCA account.tax.kind
+* [QUA] Test coverage 60% (520: 206+314) [0 TestPoints] - quality rating 36 (target 100)
+* [IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade
+
 10.0.2.1.28 (2025-11-13)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * [IMP] Fiscal document from fiscal position / Documento fiscale da posizione fiscale
 * [QUA] Test coverage 60% (520: 206+314) [0 TestPoints] - quality rating 36 (target 100)
-
-10.0.2.1.27 (2024-07-30)
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-* [FIX] welfare.fund description
-* [QUA] Test coverage 61% (516: 202+314) [0 TestPoints] - quality rating 37 (target 100)
-
-10.0.2.1.26 (2024-07-16)
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-* [IMP] New field efatt_xml_rounding
-* [QUA] Test coverage 61% (516: 202+314) [0 TestPoints] - quality rating 37 (target 100)
-
-10.0.2.1.25 (2024-03-09)
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-* [FIX] Field carrier_id conflicts with other modules
-* [QUA] Test coverage 61% (515: 202+313) [0 TestPoints] - quality rating 37 (target 100)
-
-10.0.2.1.24 (2024-02-01)
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-* [IMP] Sender on invoice header / Soggetto emittente in testata fattura
-* [QUA] Test coverage 61% (515: 202+313) [0 TestPoints] - quality rating 37 (target 100)
 
 
 
@@ -349,7 +332,7 @@ Odoo is a trademark of `Odoo S.A. <https://www.odoo.com/>`__ (formerly OpenERP)
 Authors | Autori
 ----------------
 
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 
 
 
@@ -363,7 +346,6 @@ Contributors | Partecipanti
 Acknowledges | Riconoscimenti
 -----------------------------
 
-* `Abstract <https://www.abstract.it>`__
 * `Odoo Italia Network <https://www.odoo-italia.net>`__
 * `Davide Corio <davide.corio@abstract.it>`__
 * `Lorenzo Battistini <lorenzo.battistini@agilebg.com>`__
@@ -402,7 +384,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2025-11-13
+Last Update / Ultimo aggiornamento: 2026-12-27
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status

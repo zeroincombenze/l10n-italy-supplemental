@@ -1,3 +1,11 @@
+10.0.1.3.63 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Tax nature is OCA model account.tax.kind / Natura IVA nel modello OCA account.tax.kind
+* [IMP] Import does not find both 2026 and 2027 tax codes / L'importazione non trova insieme i codici IVA 2026 e 2027
+* [QUA] Test coverage 73% (1569: 423+1146) [0 TestPoints] - quality rating 43 (target 100)
+* [IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade
+
 10.0.1.3.62 (2026-12-04)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 

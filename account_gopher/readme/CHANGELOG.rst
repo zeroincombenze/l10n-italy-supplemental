@@ -1,3 +1,10 @@
+10.0.0.2.10 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Tax nature is OCA model account.tax.kind / Natura IVA nel modello OCA account.tax.kind
+* [IMP] 2027 tax codes are not changed / I codici IVA 2027 non sono modificati
+* [IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade
+
 10.0.0.2.9 (2024-03-25)
 ~~~~~~~~~~~~~~~~~~~~~~~
 

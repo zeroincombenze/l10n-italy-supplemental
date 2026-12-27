@@ -1,5 +1,5 @@
 ============================================================================
-|icon| Agenzia delle Entrate (italian IRS)/Agenzia delle Entrate 10.0.0.3.10
+|icon| Agenzia delle Entrate (italian IRS)/Agenzia delle Entrate 10.0.0.3.11
 ============================================================================
 
 **Codes & Definitions from IRS**
@@ -203,6 +203,14 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
+10.0.0.3.11 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Model italy.ade.tax.nature replaced by OCA model account.tax.kind (module l10n_it_account_tax_kind) / Modello italy.ade.tax.nature sostituito dal modello OCA account.tax.kind
+* [IMP] Update stops if both old and new tables of tax natures exist / L'aggiornamento si ferma se esistono sia la vecchia che la nuova tabella delle nature
+* [QUA] Test coverage 64% (177: 64+113) [38 TestPoints] - quality rating 53 (target 100)
+* [IMP] Old external references l10n_it_ade.n* still work / I vecchi riferimenti esterni l10n_it_ade.n* restano validi
+
 10.0.0.3.10 (2026-10-10)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -210,13 +218,6 @@ ChangeLog History | Cronologia modifiche
 * [IMP] New account tax mapping / Associazione conto IVA vendite acquisti su codice
 * [IMP] Fiscal document type moved from l10n_it_einvoice_base / Documento fiscale 
 * [QUA] Test coverage 65% (190: 66+124) [38 TestPoints] - quality rating 53 (target 100)
-
-10.0.0.3.9 (2024-01-29)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-* [IMP] Fiscal document TD28 / Documento fiscale TD28
-* [IMP] Fiscal document: searching improvements / Migliorie ricerca documento fiscale
-* [FIX] TD20 is self invoice
 
 
 
@@ -232,7 +233,7 @@ Odoo is a trademark of `Odoo S.A. <https://www.odoo.com/>`__ (formerly OpenERP)
 Authors | Autori
 ----------------
 
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 
 
 
@@ -246,7 +247,6 @@ Contributors | Partecipanti
 Acknowledges | Riconoscimenti
 -----------------------------
 
-* `Alessandro Camilli <alessandrocamilli@openforce.it>`__
 * `Davide Corio <info@davidecorio.com>`__
 * `Lorenzo Battistini <lorenzo.battistini@agilebg.com>`__
 * `Alex Comba <alex.comba@agilebg.com>`__
@@ -278,7 +278,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-10-10
+Last Update / Ultimo aggiornamento: 2026-12-27
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status

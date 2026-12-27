@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2018-23 - SHS-AV s.r.l. <https://www.zeroincombenze.it/>
+# Copyright 2018-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # Contributions to development, thanks to:
 # * Antonio Maria Vigliotti <antoniomaria.vigliotti@gmail.com>
@@ -9,18 +9,18 @@
 #
 {
     "name": "Agenzia delle Entrate (italian IRS)",
-    "version": "10.0.0.3.10",
+    "version": "10.0.0.3.11",
     "category": "Localization/Italy",
     "summary": "Codes & Definitions from IRS",
-    "author": "SHS-AV s.r.l.",
+    "author": "Zeroincombenze srls",
     "website": "https://github.com/OCA/l10n-italy",
     "development_status": "Beta",
     "license": "LGPL-3",
-    "depends": ["account"],
-    "external_dependencies": {"python": ["pyxb"]},
+    "depends": ["account", "l10n_it_account_tax_kind"],
+    "external_dependencies": {"python": ["openupgradelib", "pyxb"]},
     "data": [
         "security/ir.model.access.csv",
-        "data/italy_ade_tax_nature.xml",
+        "data/account_tax_kind.xml",
         "data/italy_ade_codice_carica.xml",
         "data/italy_ade_invoice_type.xml",
         "data/italy_ade_tax_assosoftware.xml",

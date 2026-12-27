@@ -1,3 +1,11 @@
+10.0.0.3.11 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Model italy.ade.tax.nature replaced by OCA model account.tax.kind (module l10n_it_account_tax_kind) / Modello italy.ade.tax.nature sostituito dal modello OCA account.tax.kind
+* [IMP] Update stops if both old and new tables of tax natures exist / L'aggiornamento si ferma se esistono sia la vecchia che la nuova tabella delle nature
+* [QUA] Test coverage 64% (177: 64+113) [38 TestPoints] - quality rating 53 (target 100)
+* [IMP] Old external references l10n_it_ade.n* still work / I vecchi riferimenti esterni l10n_it_ade.n* restano validi
+
 10.0.0.3.10 (2026-10-10)
 ~~~~~~~~~~~~~~~~~~~~~~~
 

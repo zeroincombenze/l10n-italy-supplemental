@@ -5,13 +5,13 @@
 # Copyright 2018       - Lorenzo Battistini
 # Copyright 2018       - Sergio Zanchetta (Associazione PNLUG - Gruppo Odoo)
 # Copyright 2018-19 - Odoo Italia Associazione <https://www.odoo-italia.org>
-# Copyright 2018-26 - SHS-AV s.r.l. <https://www.zeroincombenze.it>
+# Copyright 2018-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 #
 {
     "name": "ITA - Fattura elettronica - Ricezione",
-    "version": "10.0.1.3.62",
+    "version": "10.0.1.3.63",
     "category": "Localization/Italy",
     "summary": "E-invoice receive",
     "author": (
@@ -33,7 +33,10 @@
         "l10n_it_reverse_charge",
         "l10n_it_withholding_tax",
     ],
-    "version_depends": ["l10n_it_einvoice_base>=10.0.2.1.26"],
+    "version_depends": [
+        "l10n_it_ade>=10.0.0.3.11",
+        "l10n_it_einvoice_base>=10.0.2.1.26",
+    ],
     "external_dependencies": {'python': ['pyxb', 'unidecode']},
     "data": [
         "security/ir.model.access.csv",
@@ -47,4 +50,5 @@
     ],
     "maintainer": "Antonio M. Vigliotti <antoniomaria.vigliotti@gmail.com>",
     "installable": True,
+    "pre_init_hook": "check_4_depending",
 }

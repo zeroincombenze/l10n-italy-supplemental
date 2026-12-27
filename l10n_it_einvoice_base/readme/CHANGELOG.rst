@@ -1,3 +1,10 @@
+10.0.2.1.29 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [REF] Tax nature is OCA model account.tax.kind / Natura IVA nel modello OCA account.tax.kind
+* [QUA] Test coverage 60% (520: 206+314) [0 TestPoints] - quality rating 36 (target 100)
+* [IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade
+
 10.0.2.1.28 (2025-11-13)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 

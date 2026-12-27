@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2018-20 - SHS-AV s.r.l. <https://www.zeroincombenze.it/>
+# Copyright 2018-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # Contributions to development, thanks to:
 # * Antonio Maria Vigliotti <antoniomaria.vigliotti@gmail.com>
@@ -149,7 +149,7 @@ class WelfareFundDataLine(models.Model):
 
     name = fields.Many2one("welfare.fund.type", string="Welfare Fund Type")
     tax_kind_id = fields.Many2one(
-        "italy.ade.tax.nature", string="Non taxable nature", oldname="tax_nature_id")
+        "account.tax.kind", string="Non taxable nature", oldname="tax_nature_id")
     welfare_rate_tax = fields.Float("Welfare Tax Rate")
     welfare_amount_tax = fields.Float("Welfare Tax Amount")
     welfare_taxable = fields.Float("Welfare Taxable")
@@ -333,7 +333,7 @@ class FaturapaSummaryData(models.Model):
     _name = "faturapa.summary.data"
     tax_rate = fields.Float("Tax Rate")
     non_taxable_nature = fields.Many2one(
-        "italy.ade.tax.nature", string="No taxable nature"
+        "account.tax.kind", string="No taxable nature"
     )
     incidental_charges = fields.Float("Incidental Charges")
     rounding = fields.Float("Rounding")

@@ -1,0 +1,281 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 10.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.view_tax_search_tax2027
+msgid "2026 codes replaced"
+msgstr "Codici 2026 sostituiti"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_account_tax_tax_2026_id
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_tax_id
+msgid "2026 tax code"
+msgstr "Codice IVA 2026"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.view_tax_search_tax2027
+msgid "2027 codes"
+msgstr "Codici 2027"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_new_law_reference
+msgid "2027 law reference"
+msgstr "Riferimento normativo 2027"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_new_name
+msgid "2027 name"
+msgstr "Nome 2027"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_account_tax_tax_2027_id
+msgid "2027 tax code"
+msgstr "Codice IVA 2027"
+
+#. module: l10n_it_tax2027
+#: model:ir.model,name:l10n_it_tax2027.model_wizard_tax2027_line
+msgid "2027 tax code to create"
+msgstr "Codice IVA 2027 da creare"
+
+#. module: l10n_it_tax2027
+#: code:addons/l10n_it_tax2027/wizard/wizard_tax2027.py:69
+#, python-format
+msgid "2027 tax codes"
+msgstr "Codici IVA 2027"
+
+#. module: l10n_it_tax2027
+#: selection:account.invoice,tax_law_year:0
+msgid "By invoice date"
+msgstr "Per data fattura"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid "Cancel"
+msgstr "Annulla"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_company_id
+msgid "Company"
+msgstr "Azienda"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_selected
+msgid "Create"
+msgstr "Crea"
+
+#. module: l10n_it_tax2027
+#: model:ir.actions.act_window,name:l10n_it_tax2027.action_wizard_tax2027
+#: model:ir.model,name:l10n_it_tax2027.model_wizard_tax2027
+#: model:ir.ui.menu,name:l10n_it_tax2027.menu_wizard_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid "Create 2027 tax codes"
+msgstr "Crea codici IVA 2027"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid "Create tax codes"
+msgstr "Crea codici IVA"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_create_uid
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_create_uid
+msgid "Created by"
+msgstr "Creato da"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_create_date
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_create_date
+msgid "Created on"
+msgstr "Creato il"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_display_name
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: l10n_it_tax2027
+#: model:ir.model,name:l10n_it_tax2027.model_fatturapa_fiscal_position
+msgid "Electronic Invoice Fiscal Position"
+msgstr "Posizione fiscale fattura elettronica"
+
+#. module: l10n_it_tax2027
+#: selection:account.invoice,tax_law_year:0
+msgid "From 2027 (D.Lgs. 10/2026)"
+msgstr "Dal 2027 (D.Lgs. 10/2026)"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_id
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_it_tax2027
+#: model:ir.model,name:l10n_it_tax2027.model_account_invoice
+msgid "Invoice"
+msgstr "Fattura"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027___last_update
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line___last_update
+msgid "Last Modified on"
+msgstr "Ultima modifica il"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_write_uid
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_write_uid
+msgid "Last Updated by"
+msgstr "Ultimo aggiornamento di"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_write_date
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_write_date
+msgid "Last Updated on"
+msgstr "Ultimo aggiornamento il"
+
+#. module: l10n_it_tax2027
+#: code:addons/l10n_it_tax2027/wizard/wizard_tax2027.py:61
+#, python-format
+msgid "No tax code selected"
+msgstr "Nessun codice IVA selezionato"
+
+#. module: l10n_it_tax2027
+#: selection:wizard.tax2027.line,state:0
+msgid "Not translated"
+msgstr "Non tradotto"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid ""
+"Replace 2026 codes with 2027 codes in products, accounts, fiscal positions "
+"and company?"
+msgstr ""
+"Sostituire i codici 2026 con i codici 2027 in prodotti, conti, posizioni "
+"fiscali e azienda?"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid ""
+"Replace 2027 codes with 2026 codes in products, accounts, fiscal positions "
+"and company?"
+msgstr ""
+"Sostituire i codici 2027 con i codici 2026 in prodotti, conti, posizioni "
+"fiscali e azienda?"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid "Restore 2026 codes on products"
+msgstr "Ripristina codici 2026 sui prodotti"
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid ""
+"Select the tax codes to duplicate with the new law references. Check\n"
+"                    the lines which are not fully translated before selecting them."
+msgstr ""
+"Selezionare i codici IVA da duplicare con i nuovi riferimenti normativi. "
+"Controllare le righe non tradotte del tutto prima di selezionarle."
+
+#. module: l10n_it_tax2027
+#: model:ir.ui.view,arch_db:l10n_it_tax2027.wizard_tax2027_form
+msgid "Set 2027 codes on products"
+msgstr "Imposta codici 2027 sui prodotti"
+
+#. module: l10n_it_tax2027
+#: model:ir.model,name:l10n_it_tax2027.model_account_tax
+msgid "Tax"
+msgstr "Imposta"
+
+#. module: l10n_it_tax2027
+#: code:addons/l10n_it_tax2027/models/account_tax.py:44
+#, python-format
+msgid "Tax %s: a 2027 code cannot be linked to another 2027 code"
+msgstr ""
+"Imposta %s: un codice 2027 non può essere collegato a un altro codice 2027"
+
+#. module: l10n_it_tax2027
+#: code:addons/l10n_it_tax2027/models/account_tax.py:49
+#, python-format
+msgid "Tax %s: a code linked to a 2026 code must be valid from 2027"
+msgstr ""
+"Imposta %s: un codice collegato a un codice 2026 deve essere valido dal 2027"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,help:l10n_it_tax2027.field_account_tax_tax_2026_id
+msgid "Tax code replaced by this one, valid until 2026-12-31"
+msgstr "Codice IVA sostituito da questo, valido fino al 31-12-2026"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,help:l10n_it_tax2027.field_account_tax_tax_2027_id
+msgid "Tax code which replaces this one from 2027-01-01"
+msgstr "Codice IVA che sostituisce questo dal 01-01-2027"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,help:l10n_it_tax2027.field_account_tax_valid_2027
+msgid ""
+"Tax code with the law references in force from 2027-01-01 (D.Lgs. 10/2026)"
+msgstr ""
+"Codice IVA con i riferimenti normativi in vigore dal 01-01-2027 (D.Lgs. "
+"10/2026)"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_ids
+msgid "Tax codes"
+msgstr "Codici IVA"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,help:l10n_it_tax2027.field_account_invoice_tax_law_year
+msgid ""
+"Tax codes to use in this document. By invoice date: 2027 codes from 2027-01-01; a credit note follows the date of its invoice.\n"
+"Choose 2026 for operations of 2026 invoiced in 2027."
+msgstr ""
+"Codici IVA da usare in questo documento. Per data fattura: codici 2027 dal 01-01-2027; la nota di credito segue la data della sua fattura.\n"
+"Scegliere 2026 per operazioni del 2026 fatturate nel 2027."
+
+#. module: l10n_it_tax2027
+#: code:addons/l10n_it_tax2027/models/account_tax.py:61
+#, python-format
+msgid ""
+"Taxes %s and %s cannot be linked: company, scope, computation and amount "
+"must be the same"
+msgstr ""
+"Le imposte %s e %s non sono collegabili: azienda, ambito, calcolo e importo "
+"devono essere uguali"
+
+#. module: l10n_it_tax2027
+#: selection:wizard.tax2027.line,state:0
+msgid "To check"
+msgstr "Da controllare"
+
+#. module: l10n_it_tax2027
+#: selection:wizard.tax2027.line,state:0
+msgid "Translated"
+msgstr "Tradotto"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_wizard_tax2027_line_state
+msgid "Translation"
+msgstr "Traduzione"
+
+#. module: l10n_it_tax2027
+#: selection:account.invoice,tax_law_year:0
+msgid "Until 2026 (DPR 633/72)"
+msgstr "Fino al 2026 (DPR 633/72)"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_account_invoice_tax_law_year
+msgid "VAT law references"
+msgstr "Riferimenti normativi IVA"
+
+#. module: l10n_it_tax2027
+#: model:ir.model.fields,field_description:l10n_it_tax2027.field_account_tax_valid_2027
+msgid "Valid from 2027"
+msgstr "Valido dal 2027"

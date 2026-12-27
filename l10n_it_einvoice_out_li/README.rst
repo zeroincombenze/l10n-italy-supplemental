@@ -1,5 +1,5 @@
 =========================================================================================================
-|icon| ITA - Fattura elettronica - Emissione - Dichiarazione d'intento/l10n_it_einvoice_out_li 10.0.1.0.3
+|icon| ITA - Fattura elettronica - Emissione - Dichiarazione d'intento/l10n_it_einvoice_out_li 10.0.1.0.4
 =========================================================================================================
 
 **Dichiarazioni d'intento in fattura elettronica**
@@ -120,15 +120,15 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
+10.0.1.0.4 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [IMP] Law reference from 2027 / Riferimento normativo dal 2027 (D.Lgs. 10/2026)
+
 10.0.1.0.3 (2026-02-27)
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 * [QUA] Test coverage 33% (27: 18+9) [0 TestPoints] - quality rating 23 (target 100)
-
-10.0.1.0.2 (2022-02-07)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-* [FIX] No N1 in VAT summary / Non aggiunge codice N1 in riepilogo IVA se non LI
 
 
 
@@ -146,7 +146,7 @@ Authors | Autori
 
 * Marco Colombo <False>
 * `Odoo Community Association (OCA) <https://odoo-community.org>`__
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 
 
 
@@ -182,7 +182,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-02-27
+Last Update / Ultimo aggiornamento: 2026-12-27
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status

@@ -20,7 +20,7 @@ class AccountTax(models.Model):
         the historical behaviour) from an issued invoice ("sale"), imported by
         l10n_it_einvoice_import.
         """
-        TaxNature = self.env["italy.ade.tax.nature"]
+        TaxNature = self.env["account.tax.kind"]
         IrValues = self.env["ir.values"]
         tax_rate = float(tax_rate_int)
         default_field = (
@@ -59,6 +59,10 @@ class AccountTax(models.Model):
                 kind_id = TaxNature.search([("code", "=", tax_kind)])
                 if kind_id:
                     domain.append(("kind_id", "=", kind_id.id))
+        if "tax_2027_id" in self._fields:
+            # Module l10n_it_tax2027: do not find both the 2026 code and its 2027 code.
+            # The code valid at the invoice date is set when the invoice is validated
+            domain.append(("tax_2027_id", "=", False))
         account_taxes = self.search(domain, order="sequence")
         errmsg = ""
         if not account_taxes:

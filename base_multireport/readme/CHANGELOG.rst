@@ -1,3 +1,9 @@
+10.0.0.2.36 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [QUA] Test coverage 80% (518: 103+415) [13 TestPoints] - quality rating 47 (target 100)
+* [IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade
+
 10.0.0.2.35 (2026-08-26)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 

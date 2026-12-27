@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2018-21 - SHS-AV s.r.l. <https://www.zeroincombenze.it/>
+# Copyright 2018-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # Contributions to development, thanks to:
 # * Antonio Maria Vigliotti <antoniomaria.vigliotti@gmail.com>
@@ -9,7 +9,7 @@
 #
 {
     "name": "EInvoice + FatturaPA",
-    "version": "10.0.2.1.28",
+    "version": "10.0.2.1.29",
     "category": "Localization/Italy",
     "summary": "Infrastructure for Italian Electronic Invoice + FatturaPA",
     "author": "SHS-AV s.r.l.",
@@ -28,6 +28,7 @@
         "l10n_it_fiscal_payment_term",
         "account_invoice_partner_carrier",
     ],
+    "version_depends": ["l10n_it_ade>=10.0.0.3.11"],
     "external_dependencies": {'python': ['pyxb']},
     "version_external_dependencies": ["pyxb>=1.2.5"],
     "conflicts": ["l10n_it_fatturapa"],

@@ -1,4 +1,4 @@
-10.0.1.0.32 (2026-09-26)
+10.0.1.0.32 (2026-12-27)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * [FIX] Do not parse the xml file to compute attachment data / Dati allegato calcolati senza leggere il file XML

@@ -3,7 +3,7 @@
 
     <record id="view_tax_nature_tree" model="ir.ui.view">
         <field name="name">view.tax.nature.tree</field>
-        <field name="model">italy.ade.tax.nature</field>
+        <field name="model">account.tax.kind</field>
         <field name="arch" type="xml">
             <tree string="Natura IVA">
                 <field name="code" />
@@ -15,7 +15,7 @@
 
     <record id="view_tax_nature_form" model="ir.ui.view">
         <field name="name">view.tax.nature.form</field>
-        <field name="model">italy.ade.tax.nature</field>
+        <field name="model">account.tax.kind</field>
         <field name="arch" type="xml">
             <form string="Tax Nature">
                 <group>
@@ -30,7 +30,7 @@
 
     <record id="action_tax_nature" model="ir.actions.act_window">
         <field name="name">Tax Nature</field>
-        <field name="res_model">italy.ade.tax.nature</field>
+        <field name="res_model">account.tax.kind</field>
         <field name="view_id" ref="view_tax_nature_tree" />
     </record>
 

@@ -3,19 +3,80 @@
     <div class="oe_row oe_spaced">
         <div class="oe_span6">
             <p align="center">
-                <img src="/l10n_uk/static/description/icon.png" alt="English" style="width:16px;height:16px;"/>
-                <img src="/l10n_us/static/description/icon.png" alt="English" style="width:16px;height:16px;"/>
+                <img src="l10n_uk.png" alt="English" style="width:28px;height:16px;"/>
+                <img src="l10n_us.png" alt="English" style="width:28px;height:16px;"/>
             </p>
             <h2 class="oe_slogan" style="color:#162832;">Comunicazione periodica IVA</h2>
         </div>
         <div class="oe_span6">
             <p align="center">
-                <img src="/l10n_it/static/description/icon.png" alt="Italiano" style="width:16px;height:16px;"/>
+                <img src="l10n_it.png" alt="Italiano" style="width:28px;height:16px;"/>
             </p>
             <h2 class="oe_slogan" style="color:#162832;">Sommario non disponibile</h2>
         </div>
         <div class="oe_demo oe_screenshot">
             Unknown description_img
+        </div>
+    </div>
+</section>
+
+<section>
+    <div>
+        <div class="oe_span6">
+            <p align="center">
+                <img src="l10n_uk.png" alt="English" style="width:28px;height:16px;"/>
+                <img src="l10n_us.png" alt="English" style="width:28px;height:16px;"/>
+            </p>
+            <p class="oe_mt16" align="justify">Generate xml file for sending to Agenzia delle Entrate, kwnown as Spesometro.</p>
+        </div>
+        <div class="oe_span6">
+            <p align="center">
+                <img src="l10n_it.png" alt="Italiano" style="width:28px;height:16px;"/>
+            </p>
+            <p class="oe_mt16" align="justify">Gestisce la Comunicazione periodica IVA con l'elenco delle fatture emesse e
+ricevute e genera il file da inviare all'Agenzia delle Entrate.
+Questo obbligo &#232; conosciuto anche come Spesometro light 2018 e sostistuisce i
+precedenti obblighi chiamati Spesometro e Spesometro 2017.
+<p align="justify">
+
+<code>
+    Destinatari:
+</code>
+</p><p align="justify">
+Tutti i soggetti IVA (con partita IVA)
+</p><p align="justify">
+
+<code>
+    Normativa e prassi:
+</code>
+</p><p align="justify">
+<ul>
+<li><a href="https://www.gazzettaufficiale.it/eli/id/2010/05/31/010G0101/sg">Art. 21 D.L. n. 78/2010</a></li>
+<li><a href="https://www.gazzettaufficiale.it/eli/id/2016/10/24/16G00209/sg">Art. 4 D.L. n. 193/2016</a></li>
+<li><a href="https://www.gazzettaufficiale.it/eli/id/2017/12/05/17A08254/SG">Art. 1ter D.L. n. 148/2017</a></li>
+<li><a href="https://www.agenziaentrate.gov.it/wps/wcm/connect/4e22d9ab-2bbd-4e3f-9e60-a9a8cbf70232/PROVVEDIMENTO+PROT.+58793+DEL+27+MARZO+2017.pdf?MOD=AJPERES">Provvedimenti Agenzia delle entrate del 27 marzo 2017, numero 58793</a></li>
+<li><a href="https://www.agenziaentrate.gov.it/wps/content/Nsilib/Nsi/Schede/Comunicazioni/Dati+Fatture+%28c.d.+nuovo+spesometro%29/Scheda+informativa+Dati+Fatture+c.d.+nuovo+spesometro/?page=schedecomunicazioni">Info Agenzia delle Entrate</a></li>
+</ul>
+</p><p align="justify">
+Note fiscali da circolare Agenzia delle Entrate su tipo documento fiscale:
+</p><p align="justify">
+<ul>
+<li>Le autofatture, per fatture non ricevute dopo 4 mesi, rif. art. 6 c.8 D.Lgs 471/97, (codice TD20) sono inserite nella comunicazione.</li>
+<li>Le autofatture da reverse charge nazionale (codice TD01) non sono inserite nello spesometro. Marcare il registro sezionale come registro con e-fatture.</li>
+<li>Le autofatture da reverse charge estero (codice TD01) non sono inserite nello spesometro. La relativa fattura d'acquisto &#232; inserita nell'"esterometro". Marcare il registro sezionale come registro con e-fatture</li>
+</ul>
+</p><p align="justify">
+<br/>
+</p><p align="justify">
+Il software permette di operare in modalit&#224; 2017 per rigenerare eventuali file
+in formato 2017. Per eseguire questa funzione, prima di avviare Odoo eseguire
+la seguente istruzione:
+</p><p align="justify">
+
+<code>
+     export SPESOMETRO_VERSION=2.0
+</code>
+</p></p>
         </div>
     </div>
 </section>
@@ -101,8 +162,8 @@
         <h3 align="center" style="color:#162832;font-size: 26px;font-weight: 300;">Usage | Utilizzo</h3>
         <div class="oe_span6">
             <p align="center">
-                <img src="/l10n_uk/static/description/icon.png" alt="English" style="width:16px;height:16px;"/>
-                <img src="/l10n_us/static/description/icon.png" alt="English" style="width:16px;height:16px;"/>
+                <img src="l10n_uk.png" alt="English" style="width:28px;height:16px;"/>
+                <img src="l10n_us.png" alt="English" style="width:28px;height:16px;"/>
             </p>
             <p class="oe_mt16" align="justify"><ul>
 <li><img src="https://raw.githubusercontent.com/zeroincombenze/grymb/master/awesome/menu.png"/> Contabilit&#224; &gt; Configurazione &gt; Sezionali &gt; Sezionali :point_right: Impostare sezionali autofatture</li>
@@ -114,29 +175,9 @@
         </div>
         <div class="oe_span6">
             <p align="center">
-                <img src="/l10n_it/static/description/icon.png" alt="Italiano" style="width:16px;height:16px;"/>
+                <img src="l10n_it.png" alt="Italiano" style="width:28px;height:16px;"/>
             </p>
             <p class="oe_mt16" align="justify"/>
-        </div>
-    </div>
-</section>
-
-<section>
-    <div class="oe_row oe_spaced">
-        <h3 align="center" style="color:#162832;font-size: 26px;font-weight: 300;">ChangeLog History | Cronologia modifiche</h3>
-        <div class="oe_span12">
-<h4>10.0.0.2.4 (2022-06-30)</h4>
-<p align="justify">
-<ul>
-<li>[IMP] Tax nature_id renamed</li>
-</ul>
-</p><p align="justify">
-<h4>10.0.0.2.3 (2022-06-20)</h4>
-</p><p align="justify">
-<ul>
-<li>[IMP] Fiscal document type renamed</li>
-</ul>
-</p>
         </div>
     </div>
 </section>
@@ -159,13 +200,33 @@
     </div>
 </section>
 
+<section>
+    <div class="oe_row oe_spaced">
+        <h3 align="center" style="color:#162832;font-size: 26px;font-weight: 300;">ChangeLog History | Cronologia modifiche</h3>
+        <div class="oe_span12">
+<h4>10.0.0.2.5 (2026-12-27)</h4>
+<p align="justify">
+<ul>
+<li>[IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade</li>
+</ul>
+</p><p align="justify">
+<h4>10.0.0.2.4 (2022-06-30)</h4>
+</p><p align="justify">
+<ul>
+<li>[IMP] Tax nature_id renamed</li>
+</ul>
+</p>
+        </div>
+    </div>
+</section>
+
 <section class="oe_container">
     <div class="oe_row oe_spaced">
         <h3 align="center" style="color:#162832;font-size: 26px;font-weight: 300;">Credits | Ringraziamenti</h3>
         <div class="oe_span6" align="left">
             <p class="oe_mt16"><b>Authors | Autori:</b></p>
             <p class="oe_mt16"><ul>
-<li><a href="https://www.zeroincombenze.it">SHS-AV s.r.l.</a></li>
+<li><a href="https://www.zeroincombenze.it">Zeroincombenze srls</a></li>
 </ul></p>
         </div>
         <div class="oe_span6" align="left">
@@ -181,7 +242,7 @@
         </div>
     </div>
     <div class="oe_row oe_spaced">
-        <p>This module is part of <a href="https://github.com/zeroincombenze/l10n-italy">l10n-italy</a> project.</p>
-        <p>Published information on | Informazioni pubblicate: 2024-06-06</p>
+        <p>This module is part of <a href="https://github.com/zeroincombenze/l10n-italy-supplemental">l10n-italy-supplemental</a> project.</p>
+        <p>Published information on | Informazioni pubblicate: 2026-12-27</p>
     </div>
 </section>

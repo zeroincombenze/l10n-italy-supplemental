@@ -1,10 +1,10 @@
 =====================================================================================
-|icon| ITA - Comunicazione liquidazione IVA/Comunicazione liquidazione IVA 10.0.1.5.6
+|icon| ITA - Comunicazione liquidazione IVA/Comunicazione liquidazione IVA 10.0.1.5.7
 =====================================================================================
 
 **Esportazione file xml LIPE**
 
-.. |icon| image:: https://raw.githubusercontent.com/zeroincombenze/l10n-italy/10.0/l10n_it_vat_statement_communication/static/description/icon.png
+.. |icon| image:: https://raw.githubusercontent.com/zeroincombenze/l10n-italy-supplemental/10.0/l10n_it_vat_statement_communication/static/description/icon.png
 
 
 .. contents::
@@ -24,7 +24,7 @@ I dati possono essere caricati da liquidazioni IVA effettuate in odoo tramite `a
 
 |thumbnail|
 
-.. |thumbnail| image:: https://raw.githubusercontent.com/zeroincombenze/l10n-italy/10.0/l10n_it_vat_statement_communication/static/description/description.png
+.. |thumbnail| image:: https://raw.githubusercontent.com/zeroincombenze/l10n-italy-supplemental/10.0/l10n_it_vat_statement_communication/static/description/description.png
 
 
 Configuration | Configurazione
@@ -105,7 +105,7 @@ Installation | Installazione
 ::
 
     # Odoo repository installation; OCB repository must be installed
-    deploy_odoo clone -r l10n-italy -b 10.0 -G zero -p $HOME/10.0
+    deploy_odoo clone -r l10n-italy-supplemental -b 10.0 -G zero -p $HOME/10.0
     # Upgrade virtual environment
     vem amend $HOME/10.0/venv_odoo
 
@@ -116,7 +116,7 @@ Upgrade | Aggiornamento
 
 ::
 
-    deploy_odoo update -r l10n-italy -b 10.0 -G zero -p $HOME/10.0
+    deploy_odoo update -r l10n-italy-supplemental -b 10.0 -G zero -p $HOME/10.0
     vem amend $HOME/10.0/venv_odoo
     # Adjust following statements as per your system
     sudo systemctl restart odoo
@@ -135,7 +135,7 @@ Get involved | Ci mettiamo in gioco
 
 Bug reports are welcome! You can use the issue tracker to report bugs,
 and/or submit pull requests on `GitHub Issues
-<https://github.com/zeroincombenze/l10n-italy/issues>`_.
+<https://github.com/zeroincombenze/l10n-italy-supplemental/issues>`_.
 
 In case of trouble, please check there if your issue has already been reported.
 
@@ -153,6 +153,11 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
+
+10.0.1.5.7 (2026-12-27)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* [IMP] Minimum version of l10n_it_ade is checked / Controllo versione minima di l10n_it_ade
 
 10.0.1.5.5 (2025-05-31)
 ~~~~~~~~~~~~~~~~~~~~~~~
@@ -182,7 +187,7 @@ Authors | Autori
 
 * Openforce di Camilli Alessandro <False>
 * `Odoo Community Association (OCA) <https://odoo-community.org>`__
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 
 
 
@@ -217,9 +222,9 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 |
 |
 
-This module is part of l10n-italy project.
+This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-05-31
+Last Update / Ultimo aggiornamento: 2026-12-27
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Alfa-black.png
     :target: https://odoo-community.org/page/development-status

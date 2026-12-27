@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2018-23 - SHS-AV s.r.l. <https://www.zeroincombenze.it>
+# Copyright 2018-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 
 import os
@@ -16,7 +16,7 @@ TEST_ITALY_ADE_CODICE_CARICA = {
     },
 }
 
-TEST_ITALY_ADE_TAX_NATURE = {
+TEST_ACCOUNT_TAX_KIND = {
     "z0bug.ade_TN99": {
         "code": "N9.9",
         "name": "Please, do not use this record!",
@@ -34,7 +34,7 @@ CODICE_NAME2 = u"Please, delete this record!"
 
 TEST_SETUP_LIST = [
     "italy.ade.codice.carica",
-    "italy.ade.tax.nature",
+    "account.tax.kind",
     "italy.ade.invoice.type",
 ]
 
@@ -83,7 +83,7 @@ class TestAde(SingleTransactionCase):
             text,
             [(rec.id, "[N9.9] Please, do not use this record!")]
         )
-        rec = self.env["italy.ade.tax.nature"].name_search(name="Please")
+        rec = self.env["account.tax.kind"].name_search(name="Please")
         self.assertEqual(
             text,
             rec,
@@ -110,7 +110,7 @@ class TestAde(SingleTransactionCase):
         _logger.info(
             u"🎺 Testing test_02_natura"
         )
-        self.resource_write("italy.ade.tax.nature",
+        self.resource_write("account.tax.kind",
                             xref="z0bug.ade_TN99",
                             values={"name": CODICE_NAME2})
         rec = self.resource_browse(xref="z0bug.ade_TN99")

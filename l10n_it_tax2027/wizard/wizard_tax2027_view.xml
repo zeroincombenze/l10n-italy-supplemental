@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <record id="wizard_tax2027_form" model="ir.ui.view">
+        <field name="name">wizard.tax2027.form</field>
+        <field name="model">wizard.tax2027</field>
+        <field name="arch" type="xml">
+            <form string="Create 2027 tax codes">
+                <p>
+                    Select the tax codes to duplicate with the new law references. Check
+                    the lines which are not fully translated before selecting them.
+                </p>
+                <group>
+                    <field name="company_id" groups="base.group_multi_company" />
+                    <field name="company_id" invisible="1" />
+                </group>
+                <field name="line_ids">
+                    <tree
+                        editable="bottom"
+                        create="false"
+                        decoration-warning="state == 'check'"
+                        decoration-danger="state == 'none'"
+                    >
+                        <field name="selected" />
+                        <field name="tax_id" readonly="1" force_save="1" />
+                        <field name="new_name" />
+                        <field name="new_law_reference" />
+                        <field name="state" readonly="1" force_save="1" />
+                    </tree>
+                </field>
+                <footer>
+                    <button
+                        name="action_create"
+                        type="object"
+                        string="Create tax codes"
+                        class="btn-primary"
+                    />
+                    <button
+                        name="action_masters_to_2027"
+                        type="object"
+                        string="Set 2027 codes on products"
+                        confirm="Replace 2026 codes with 2027 codes in products, accounts, fiscal positions and company?"
+                    />
+                    <button
+                        name="action_masters_to_2026"
+                        type="object"
+                        string="Restore 2026 codes on products"
+                        confirm="Replace 2027 codes with 2026 codes in products, accounts, fiscal positions and company?"
+                    />
+                    <button string="Cancel" class="btn-secondary" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_wizard_tax2027" model="ir.actions.act_window">
+        <field name="name">Create 2027 tax codes</field>
+        <field name="res_model">wizard.tax2027</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem
+        id="menu_wizard_tax2027"
+        action="action_wizard_tax2027"
+        parent="account.account_account_menu"
+        groups="account.group_account_manager"
+        sequence="30"
+    />
+
+</odoo>

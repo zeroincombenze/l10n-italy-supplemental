@@ -130,7 +130,7 @@ class WizardImportFatturapa(models.TransientModel):
 
     def get_natura(self, Natura):
         if Natura:
-            tax_kind_ids = self.env["italy.ade.tax.nature"].search(
+            tax_kind_ids = self.env["account.tax.kind"].search(
                 [("code", "=", Natura)]
             )
             if not tax_kind_ids:  # pragma: no cover

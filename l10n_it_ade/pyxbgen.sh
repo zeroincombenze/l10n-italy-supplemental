@@ -39,7 +39,7 @@ RED="\e[1;31m"
 GREEN="\e[1;32m"
 CLR="\e[0m"
 
-__version__=10.0.0.3.6
+__version__=10.0.0.3.11
 
 gen_init() {
   local mdl="${1//,/ }"

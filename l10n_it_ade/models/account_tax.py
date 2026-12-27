@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #
-# Copyright 2018-20 - SHS-AV s.r.l. <https://www.zeroincombenze.it/>
+# Copyright 2018-26 Zeroincombenze srls <https://www.zeroincombenze.it>
 #
 # Contributions to development, thanks to:
 # * Antonio Maria Vigliotti <antoniomaria.vigliotti@gmail.com>
@@ -30,7 +30,7 @@ class AccountTax(models.Model):
         return kind
 
     kind_id = fields.Many2one(
-        "italy.ade.tax.nature",
+        "account.tax.kind",
         string="Nature",
         oldname="nature_id",
         help="Nature of tax code: may be taxable, out of scope, etc ...",

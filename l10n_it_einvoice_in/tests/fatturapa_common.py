@@ -90,7 +90,7 @@ class FatturapaCommon(SingleTransactionCase):
         if tax_id:
             return tax_id
         kind_id = (
-            self.env["italy.ade.tax.nature"]
+            self.env["account.tax.kind"]
             .search(
                 [
                     (
@@ -121,7 +121,7 @@ class FatturapaCommon(SingleTransactionCase):
         if tax_id:
             return tax_id
         kind_id = (
-            self.env["italy.ade.tax.nature"]
+            self.env["account.tax.kind"]
             .search(
                 [
                     (
@@ -152,7 +152,7 @@ class FatturapaCommon(SingleTransactionCase):
         if tax_id:
             return tax_id
         kind_id = (
-            self.env["italy.ade.tax.nature"]
+            self.env["account.tax.kind"]
             .search(
                 [
                     (
