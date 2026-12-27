@@ -1,6 +1,0 @@
-Product,Quantity,Price,Subtotal,Tax Amount,Sub.Rounded,Tax Rounded
-Alpha,34.00,0.6914,23.5276,5.1717,23.51,5.17
-Beta,34.00,0.6914,23.5276,5.1717,23.51,5.17
-Gamma,32.00,0.7658,24.5056,5.3912,24.5,5.39
-TOTAL (by SUM),,,,,71.52,15.73
-TOTAL (Revaluated),,,,,,15.74
