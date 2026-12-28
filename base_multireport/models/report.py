@@ -17,7 +17,8 @@ from pyPdf import PdfFileReader, PdfFileWriter
 from pyPdf.utils import PdfReadError
 from StringIO import StringIO
 
-from odoo import api, models, tools
+from odoo import api, models
+from odoo.tools.safe_eval import safe_eval
 
 logger = getLogger(__name__)
 
@@ -239,7 +240,7 @@ class Report(models.Model):
             return result
         watermark = self.get_report_attrib("pdf_watermark", recs[0], report)
         if not watermark:
-            watermark = tools.safe_eval(
+            watermark = safe_eval(
                 self.get_report_attrib("pdf_watermark_expression", recs[0], report)
                 or "None",
                 dict(env=self.env, docs=recs),

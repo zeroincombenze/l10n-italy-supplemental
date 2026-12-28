@@ -1,5 +1,5 @@
 ================================================================
-|icon| base_rule_multireport/Multi modelli di stampa 10.0.0.2.35
+|icon| base_rule_multireport/Multi modelli di stampa 10.0.0.2.36
 ================================================================
 
 **Manage document multiple reports**
@@ -440,6 +440,12 @@ An Enhancement Proposal may be submitted if your idea gains ground.
 ChangeLog History | Cronologia modifiche
 ----------------------------------------
 
+10.0.0.2.36 (2026-12-28)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [QUA] Test coverage 80% (519: 103+416) [13 TestPoints] - quality rating 47 (target 100)
+* [FIX] Print crash "'module' object is not callable" / Errore di stampa "'module' object is not callable"
+
 10.0.0.2.35 (2026-08-26)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -472,7 +478,7 @@ Odoo is a trademark of `Odoo S.A. <https://www.odoo.com/>`__ (formerly OpenERP)
 Authors | Autori
 ----------------
 
-* `SHS-AV s.r.l. <https://www.zeroincombenze.it>`__
+* `Zeroincombenze srls <https://www.zeroincombenze.it>`__
 
 
 
@@ -507,7 +513,7 @@ La distribuzione `Zeroincombenze® <https://www.zeroincombenze.it/>`__ è proget
 
 This module is part of l10n-italy-supplemental project.
 
-Last Update / Ultimo aggiornamento: 2026-08-26
+Last Update / Ultimo aggiornamento: 2026-12-28
 
 .. |Maturity| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status
