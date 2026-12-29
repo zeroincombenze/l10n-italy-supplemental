@@ -1,3 +1,9 @@
+10.0.0.2.37 (2026-12-29)
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* [QUA] Test coverage 80% (519: 103+416) [13 TestPoints] - quality rating 47 (target 100)
+* [FIX] Print crash "'module' object is not callable" / Errore di stampa "'module' object is not callable"
+
 10.0.0.2.36 (2026-12-27)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
