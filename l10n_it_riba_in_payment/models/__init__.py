@@ -3,4 +3,5 @@
 
 from . import account_move
 from . import riba_slip_line
+from . import account_payment_method
 from . import account_payment_order

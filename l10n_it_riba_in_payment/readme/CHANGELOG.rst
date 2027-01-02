@@ -3,3 +3,4 @@
 
 * [NEW] New module: invoices in RiBa slips are in payment until collected
 * [NEW] Payment orders of supplier RiBa
+* [NEW] Supplier RiBa method (RB-o) selectable on bank journals

@@ -21,3 +21,7 @@ class TestRibaPaymentOrder(TransactionCase):
         )
         order = self.env["account.payment.order"].create({"payment_mode_id": mode.id})
         self.assertEqual(order.generate_payment_file(), (False, False))
+        journal = self.env["account.journal"].create(
+            {"name": "Bank RiBa", "type": "bank", "code": "BRIBA"}
+        )
+        self.assertIn(method, journal.available_payment_method_ids)
